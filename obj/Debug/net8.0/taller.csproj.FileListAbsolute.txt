@@ -1,0 +1,14 @@
+C:\Users\Usuario\source\repos\taller\taller\bin\Debug\net8.0\taller.exe
+C:\Users\Usuario\source\repos\taller\taller\bin\Debug\net8.0\taller.deps.json
+C:\Users\Usuario\source\repos\taller\taller\bin\Debug\net8.0\taller.runtimeconfig.json
+C:\Users\Usuario\source\repos\taller\taller\bin\Debug\net8.0\taller.dll
+C:\Users\Usuario\source\repos\taller\taller\bin\Debug\net8.0\taller.pdb
+C:\Users\Usuario\source\repos\taller\taller\obj\Debug\net8.0\taller.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\source\repos\taller\taller\obj\Debug\net8.0\taller.AssemblyInfoInputs.cache
+C:\Users\Usuario\source\repos\taller\taller\obj\Debug\net8.0\taller.AssemblyInfo.cs
+C:\Users\Usuario\source\repos\taller\taller\obj\Debug\net8.0\taller.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\source\repos\taller\taller\obj\Debug\net8.0\taller.dll
+C:\Users\Usuario\source\repos\taller\taller\obj\Debug\net8.0\refint\taller.dll
+C:\Users\Usuario\source\repos\taller\taller\obj\Debug\net8.0\taller.pdb
+C:\Users\Usuario\source\repos\taller\taller\obj\Debug\net8.0\taller.genruntimeconfig.cache
+C:\Users\Usuario\source\repos\taller\taller\obj\Debug\net8.0\ref\taller.dll
